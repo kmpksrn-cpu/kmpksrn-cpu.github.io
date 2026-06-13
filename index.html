@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="สื่อการเรียนรู้พระพุทธศาสนาแสนสนุก สำหรับน้องๆ ป.1 - เรียนรู้พุทธประวัติ หลักธรรม วันสำคัญ เกมแสนสนุก และฝึกสมาธิ">
+  <title>ห้องเรียนพระพุทธศาสนาแสนสนุก ป.1 🌸</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Itim&family=Mitr:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Background Elements for child-friendly design -->
+  <div class="cloud cloud-1"></div>
+  <div class="cloud cloud-2"></div>
+  <div class="cloud cloud-3"></div>
+  <div class="sparkle sparkle-1">⭐</div>
+  <div class="sparkle sparkle-2">✨</div>
+  <div class="sparkle sparkle-3">⭐</div>
+
+  <!-- Header Banner Section -->
+  <header class="hero-banner">
+    <div class="hero-container">
+      <div class="hero-icon-wrapper">
+        <!-- Cute Lotus SVG Icon -->
+        <svg viewBox="0 0 100 100" class="hero-lotus">
+          <path d="M50 15 C45 35 35 45 50 85 C65 45 55 35 50 15 Z" fill="#FF8A80" />
+          <path d="M50 35 C35 45 20 55 40 85 C55 75 55 60 50 35 Z" fill="#FF80AB" opacity="0.9" />
+          <path d="M50 35 C65 45 80 55 60 85 C45 75 45 60 50 35 Z" fill="#FF80AB" opacity="0.9" />
+          <path d="M50 50 C25 55 10 70 30 85 C50 85 48 75 50 50 Z" fill="#F48FB1" opacity="0.8" />
+          <path d="M50 50 C75 55 90 70 70 85 C50 85 52 75 50 50 Z" fill="#F48FB1" opacity="0.8" />
+          <circle cx="50" cy="78" r="8" fill="#FFE082" />
+        </svg>
+      </div>
+      <h1 class="main-title">ห้องเรียนพระพุทธศาสนาแสนสนุก</h1>
+      <p class="subtitle">เรียนรู้เรื่องน่ารู้ พุทธประวัติ หลักธรรม และวันสำคัญ สำหรับน้องๆ ป.1 🎉</p>
+    </div>
+  </header>
+
+  <!-- Main Navigation Tabs -->
+  <nav class="nav-container">
+    <div class="tabs-grid">
+      <button class="tab-btn active" data-tab="history-tab" id="btn-history">
+        <span class="tab-emoji">🌸</span>
+        <span class="tab-text">พุทธประวัติ</span>
+      </button>
+      <button class="tab-btn" data-tab="dhamma-tab" id="btn-dhamma">
+        <span class="tab-emoji">🌟</span>
+        <span class="tab-text">หลักธรรมนำสุข</span>
+      </button>
+      <button class="tab-btn" data-tab="days-tab" id="btn-days">
+        <span class="tab-emoji">📅</span>
+        <span class="tab-text">วันสำคัญน่ารู้</span>
+      </button>
+      <button class="tab-btn" data-tab="quiz-tab" id="btn-quiz">
+        <span class="tab-emoji">🎮</span>
+        <span class="tab-text">เกมตอบคำถาม</span>
+      </button>
+      <button class="tab-btn" data-tab="meditate-tab" id="btn-meditate">
+        <span class="tab-emoji">🧘</span>
+        <span class="tab-text">มุมฝึกสมาธิ</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Content Container -->
+  <main class="content-container">
+
+    <!-- 1. TAB: พุทธประวัติ -->
+    <section id="history-tab" class="tab-content active">
+      <h2 class="section-title text-center">🌸 ประวัติของพระพุทธเจ้า 🌸</h2>
+      <p class="section-desc text-center">มารู้จักประวัติของพระพุทธเจ้า ผู้ใจดีและมีเมตตาสอนให้พวกเราทำความดีกันเถอะ!</p>
+      
+      <!-- Interactive Story Slider/Cards -->
+      <div class="story-timeline">
+        
+        <!-- Step 1: Birth -->
+        <div class="story-card" id="card-birth">
+          <div class="story-badge step-1">ขั้นที่ 1: เกิด</div>
+          <div class="story-img-container">
+            <svg viewBox="0 0 200 200" class="story-svg">
+              <!-- Background Sky and Sun -->
+              <rect width="200" height="200" fill="#E0F7FA" rx="20" />
+              <circle cx="170" cy="40" r="15" fill="#FFB74D" />
+              <!-- Large Green Sal Tree -->
+              <path d="M50 160 Q50 80 80 80 T110 160" fill="#8D6E63" />
+              <circle cx="80" cy="80" r="35" fill="#81C784" />
+              <circle cx="105" cy="90" r="30" fill="#66BB6A" />
+              <circle cx="60" cy="100" r="25" fill="#4CAF50" />
+              <!-- Beautiful pink lotus flowers below -->
+              <!-- Lotus 1 -->
+              <path d="M40 170 Q30 155 40 145 Q50 155 40 170" fill="#F48FB1" />
+              <ellipse cx="40" cy="168" rx="8" ry="4" fill="#81C784" />
+              <!-- Lotus 2 -->
+              <path d="M80 175 Q70 160 80 150 Q90 160 80 175" fill="#F48FB1" />
+              <ellipse cx="80" cy="173" rx="10" ry="5" fill="#81C784" />
+              <!-- Lotus 3 -->
+              <path d="M120 170 Q110 155 120 145 Q130 155 120 170" fill="#F48FB1" />
+              <ellipse cx="120" cy="168" rx="8" ry="4" fill="#81C784" />
+              
+              <!-- Cute baby prince Siddhattha character -->
+              <!-- Body/Golden wrap -->
+              <path d="M80 165 C80 140 85 130 80 120 C75 120 75 125 70 120" stroke="#FFD54F" stroke-width="6" stroke-linecap="round" fill="none" />
+              <path d="M80 165 C80 145 90 140 90 130" stroke="#FFD54F" stroke-width="5" stroke-linecap="round" fill="none" />
+              <!-- Head -->
+              <circle cx="80" cy="115" r="12" fill="#FFE0B2" />
+              <circle cx="80" cy="115" r="13" stroke="#8D6E63" stroke-width="1" fill="none" />
+              <!-- Hair bun -->
+              <circle cx="80" cy="101" r="5" fill="#3E2723" />
+              <!-- Smiling Face -->
+              <circle cx="77" cy="113" r="1" fill="#3E2723" />
+              <circle cx="83" cy="113" r="1" fill="#3E2723" />
+              <path d="M77 119 Q80 123 83 119" stroke="#E53935" stroke-width="1.5" fill="none" stroke-linecap="round" />
+              <!-- Pointing finger up -->
+              <path d="M72 118 L65 110" stroke="#FFE0B2" stroke-width="3" stroke-linecap="round" />
+              <!-- Halo light -->
+              <circle cx="80" cy="115" r="22" stroke="#FFF59D" stroke-width="2" stroke-dasharray="4 2" fill="none" />
+            </svg>
+          </div>
+          <div class="story-body">
+            <h3>👶 1. วันประสูติ (วันเกิด)</h3>
+            <p class="pronounce">อ่านว่า: ประ-สูด 🌟</p>
+            <p class="story-detail">
+              พระพุทธเจ้ามีชื่อเดิมว่า <strong>"เจ้าชายสิทธัตถะ"</strong> ทรงประสูติ (เกิด) ในสวนป่าที่สวยงาม ใต้ร่มไม้ที่ชื่อว่า <strong>"ต้นสาละ"</strong> 
+            </p>
+            <div class="fun-fact">
+              <strong>✨ เรื่องน่ามหัศจรรย์:</strong> เมื่อเกิดมา เจ้าชายสามารถเดินได้ทันที <strong>7 ก้าว</strong> และมี <strong>ดอกบัว</strong> สีชมพูแสนสวยผุดขึ้นมารองรับพระบาททุกก้าวเลย!
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Enlightenment -->
+        <div class="story-card" id="card-enlightened">
+          <div class="story-badge step-2">ขั้นที่ 2: รู้จริง</div>
+          <div class="story-img-container">
+            <svg viewBox="0 0 200 200" class="story-svg">
+              <rect width="200" height="200" fill="#FFF9C4" rx="20" />
+              <!-- Large Bodhi Tree -->
+              <path d="M100 160 L100 120" stroke="#5D4037" stroke-width="10" stroke-linecap="round" />
+              <!-- Leaves -->
+              <path d="M100 50 Q60 90 100 130 Q140 90 100 50" fill="#4CAF50" opacity="0.9" />
+              <path d="M100 60 Q75 95 100 125 Q125 95 100 60" fill="#81C784" />
+              <path d="M80 80 Q55 105 80 130" fill="#2E7D32" opacity="0.7" />
+              <path d="M120 80 Q145 105 120 130" fill="#2E7D32" opacity="0.7" />
+              
+              <!-- Buddha sitting in meditation -->
+              <!-- Lotus Base -->
+              <path d="M75 165 C85 160 115 160 125 165 C130 172 70 172 75 165 Z" fill="#F48FB1" />
+              <!-- Golden Robe -->
+              <path d="M82 140 Q100 132 118 140 L122 162 H78 Z" fill="#FFB300" />
+              <path d="M88 135 L95 162" stroke="#FFA000" stroke-width="3" />
+              <!-- Hands in Lap -->
+              <ellipse cx="100" cy="155" rx="8" ry="4" fill="#FFE0B2" />
+              <!-- Head & Neck -->
+              <rect x="97" y="123" width="6" height="8" fill="#FFE0B2" />
+              <circle cx="100" cy="118" r="11" fill="#FFE0B2" />
+              <!-- Hair and Bun -->
+              <path d="M90 114 C90 108 110 108 110 114 Z" fill="#212121" />
+              <circle cx="100" cy="105" r="4.5" fill="#212121" />
+              <!-- Happy Peaceful Face -->
+              <path d="M96 117 Q98 118 99 117" stroke="#3E2723" stroke-width="1" fill="none" />
+              <path d="M101 117 Q102 118 104 117" stroke="#3E2723" stroke-width="1" fill="none" />
+              <path d="M97 122 Q100 125 103 122" stroke="#E53935" stroke-width="1" fill="none" />
+              <!-- Big Aura Radiance -->
+              <circle cx="100" cy="120" r="30" stroke="#FFD54F" stroke-width="2" stroke-dasharray="6 3" fill="none" />
+              <circle cx="100" cy="120" r="38" stroke="#FFE082" stroke-width="1.5" stroke-dasharray="10 4" fill="none" />
+            </svg>
+          </div>
+          <div class="story-body">
+            <h3>🧘 2. วันตรัสรู้ (ค้นพบความจริง)</h3>
+            <p class="pronounce">อ่านว่า: ตรัด-สะ-รู้ 🌟</p>
+            <p class="story-detail">
+              เมื่อโตขึ้น เจ้าชายทรงอยากช่วยให้ทุกคนมีความสุข ไม่มีใครต้องเสียใจ จึงทรงนั่งสมาธิใต้ <strong>"ต้นพระศรีมหาโพธิ์"</strong> จนใจสว่างแจ่มใสและค้นพบความจริงอันประเสริฐสุด
+            </p>
+            <div class="fun-fact">
+              <strong>✨ เรื่องน่ามหัศจรรย์:</strong> ทรงรู้ถึงวิธีที่จะทำให้ความทุกข์หมดไป ทำให้ทรงกลายเป็น <strong>"พระพุทธเจ้า"</strong> ผู้รู้แจ้งนั่นเองครับ!
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3: Nibbana -->
+        <div class="story-card" id="card-nibbana">
+          <div class="story-badge step-3">ขั้นที่ 3: ดับสูญ</div>
+          <div class="story-img-container">
+            <svg viewBox="0 0 200 200" class="story-svg">
+              <rect width="200" height="200" fill="#E8EAF6" rx="20" />
+              <!-- Two Sal Trees on Left and Right -->
+              <!-- Left Tree -->
+              <path d="M40 170 L40 110" stroke="#795548" stroke-width="7" />
+              <circle cx="40" cy="95" r="20" fill="#81C784" />
+              <!-- Right Tree -->
+              <path d="M160 170 L160 110" stroke="#795548" stroke-width="7" />
+              <circle cx="160" cy="95" r="20" fill="#81C784" />
+              
+              <!-- Buddha lying down down in Parinibbana (Sleeping gesture) -->
+              <!-- Bed/Platform -->
+              <rect x="50" y="155" width="100" height="15" fill="#B0BEC5" rx="3" />
+              <!-- Golden Robe of Buddha lying down -->
+              <path d="M60 143 C60 138 135 138 135 148 L140 155 L55 155 Z" fill="#FFC107" />
+              <!-- Head resting on hand/pillow -->
+              <circle cx="138" cy="142" r="9" fill="#FFE0B2" />
+              <path d="M138 138 C135 135 142 133 145 138 Z" fill="#212121" />
+              <!-- Pillow -->
+              <rect x="135" y="147" width="12" height="8" fill="#FFF9C4" rx="2" />
+              <!-- Stars/Glow of peaceful departure -->
+              <path d="M90 110 L92 115 L97 115 L93 118 L95 123 L90 120 L85 123 L87 118 L83 115 L88 115 Z" fill="#FFF176" />
+              <path d="M110 115 L112 118 L117 118 L113 121 L115 125 L110 122 L105 125 L107 121 L103 118 L108 118 Z" fill="#FFF176" />
+              <circle cx="100" cy="146" r="1" fill="#37474F" />
+            </svg>
+          </div>
+          <div class="story-body">
+            <h3>🛏️ 3. วันปรินิพพาน (จากโลกนี้ไป)</h3>
+            <p class="pronounce">อ่านว่า: ปะ-ริ-นิบ-พาน 🌟</p>
+            <p class="story-detail">
+              พระพุทธเจ้าเดินทางสั่งสอนผู้คนให้ทำความดีจนชราภาพ และในวัย 80 ปี ทรงตัดสินใจละสังขาร (จากโลกไปอย่างสงบ) ใต้ต้นสาละ 
+            </p>
+            <div class="fun-fact">
+              <strong>✨ เรื่องน่าจดจำ:</strong> แม้ตัวของพระพุทธเจ้าจะจากไปแล้ว แต่ <strong>"คำสอนที่ดีงาม"</strong> ของท่านยังคงอยู่กับพวกเราตลอดไปครับ
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- 2. TAB: หลักธรรมนำสุข -->
+    <section id="dhamma-tab" class="tab-content">
+      <h2 class="section-title text-center">🌟 หลักธรรมนำสุขสำหรับเด็กดี 🌟</h2>
+      <p class="section-desc text-center">หลักธรรมคือ "ข้อคิดดีๆ" ที่ทำตามแล้ว จะทำให้พวกเรามีความสุขและเป็นที่รักของทุกคน!</p>
+
+      <!-- Sub-section: พระรัตนตรัย -->
+      <div class="dhamma-section">
+        <h3 class="subsection-title">💎 พระรัตนตรัย (แก้วแสนวิเศษ 3 ประการ)</h3>
+        <p class="subsection-desc">เปรียบเสมือนแก้ววิเศษ 3 ดวงที่ส่องสว่างคอยคุ้มครองเด็กๆ</p>
+        
+        <div class="three-gems-grid">
+          <!-- Gem 1: Buddha -->
+          <div class="gem-card">
+            <div class="gem-icon-bg yellow">
+              <svg viewBox="0 0 100 100" class="gem-svg">
+                <circle cx="50" cy="50" r="45" fill="#FFE082" />
+                <path d="M50 30 C42 40 42 55 50 75 C58 55 58 40 50 30 Z" fill="#FFB300" />
+                <circle cx="50" cy="40" r="10" fill="#FFF9C4" />
+              </svg>
+            </div>
+            <h4>1. พระพุทธ</h4>
+            <p>คือ <strong>พระพุทธเจ้า</strong> ผู้ใจดีที่คิดค้นคำสอนให้เรามีความสุข</p>
+          </div>
+
+          <!-- Gem 2: Dhamma -->
+          <div class="gem-card">
+            <div class="gem-icon-bg green">
+              <svg viewBox="0 0 100 100" class="gem-svg">
+                <circle cx="50" cy="50" r="45" fill="#A5D6A7" />
+                <!-- Book/Scroll SVG -->
+                <rect x="25" y="30" width="50" height="40" rx="5" fill="#FFF" />
+                <line x1="32" y1="40" x2="68" y2="40" stroke="#4CAF50" stroke-width="4" stroke-linecap="round" />
+                <line x1="32" y1="50" x2="68" y2="50" stroke="#4CAF50" stroke-width="4" stroke-linecap="round" />
+                <line x1="32" y1="60" x2="55" y2="60" stroke="#4CAF50" stroke-width="4" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h4>2. พระธรรม</h4>
+            <p>คือ <strong>คำสั่งสอน</strong> ที่ดีงามของพระพุทธเจ้า เพื่อชี้ทางสว่าง</p>
+          </div>
+
+          <!-- Gem 3: Sangha -->
+          <div class="gem-card">
+            <div class="gem-icon-bg orange">
+              <svg viewBox="0 0 100 100" class="gem-svg">
+                <circle cx="50" cy="50" r="45" fill="#FFCC80" />
+                <!-- Monk/Bowl SVG -->
+                <path d="M30 75 C30 60 70 60 70 75 Z" fill="#FB8C00" />
+                <circle cx="50" cy="48" r="15" fill="#FFE0B2" />
+                <ellipse cx="50" cy="73" rx="12" ry="6" fill="#37474F" />
+              </svg>
+            </div>
+            <h4>3. พระสงฆ์</h4>
+            <p>คือ <strong>พระสงฆ์สาวก</strong> ผู้นำคำสอนของพระพุทธเจ้ามาสอนเราต่อ</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-section: โอวาท 3 -->
+      <div class="dhamma-section mt-40">
+        <h3 class="subsection-title">✨ โอวาท 3 (กฎทอง 3 ข้อสว่างใจ)</h3>
+        <p class="subsection-desc">หัวใจสำคัญของพุทธศาสนาที่เด็กๆ ทุกคนทำตามได้ง่ายมากๆ</p>
+        
+        <div class="precepts-container">
+          <!-- Exhortation 1 -->
+          <div class="precept-row">
+            <div class="precept-num num-1">1</div>
+            <div class="precept-detail">
+              <h4>การไม่ทำความชั่ว 🛑</h4>
+              <p>คือการไม่ทำให้ตัวเองและคนอื่นเดือดร้อน เช่น:</p>
+              <ul class="precept-list">
+                <li>🐱 <strong>ไม่รังแกสัตว์:</strong> มีความเมตตาต่อสัตว์น้อยใหญ่</li>
+                <li>🤫 <strong>ไม่โกหก:</strong> พูดแต่ความจริงเสมอ</li>
+                <li>🧸 <strong>ไม่หยิบของของผู้อื่น:</strong> ก่อนเล่นของเล่นเพื่อน ต้องขออนุญาตเสมอนะครับ</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Exhortation 2 -->
+          <div class="precept-row">
+            <div class="precept-num num-2">2</div>
+            <div class="precept-detail">
+              <h4>การทำความดี 💖</h4>
+              <p>คือการคิดดี พูดดี ทำสิ่งที่ดีต่อผู้อื่น เช่น:</p>
+              <ul class="precept-list">
+                <li>👨‍👩‍👦 <strong>มีความกตัญญู:</strong> ช่วยงานบ้านคุณพ่อคุณแม่ เชื่อฟังคำสอนของคุณครู</li>
+                <li>🎁 <strong>มีน้ำใจแบ่งปัน:</strong> แบ่งขนมหรือแบ่งของเล่นให้เพื่อนๆ</li>
+                <li>🗣️ <strong>พูดจาไพเราะ:</strong> พูด "สวัสดีครับ/ค่ะ", "ขอบคุณครับ/ค่ะ" และไม่พูดจาหยาบคาย</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Exhortation 3 -->
+          <div class="precept-row">
+            <div class="precept-num num-3">3</div>
+            <div class="precept-detail">
+              <h4>การทำใจให้สดชื่นบริสุทธิ์ 🌸</h4>
+              <p>คือการดูแลสมองและจิตใจให้แข็งแรงและสงบสุข เช่น:</p>
+              <ul class="precept-list">
+                <li>🧘 <strong>นั่งสมาธิสั้นๆ:</strong> ลองหลับตาและจับลมหายใจ 1-2 นาทีทุกวัน</li>
+                <li>🙏 <strong>สวดมนต์ก่อนนอน:</strong> ไหว้พระและระลึกถึงพระพุทธเจ้าก่อนนอนช่วยให้หลับสบาย</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TAB: วันสำคัญน่ารู้ -->
+    <section id="days-tab" class="tab-content">
+      <h2 class="section-title text-center">📅 วันสำคัญทางพระพุทธศาสนา 📅</h2>
+      <p class="section-desc text-center">มาเรียนรู้วันหยุดพิเศษที่มีเรื่องราวมหัศจรรย์ของพระพุทธศาสนากันครับ!</p>
+
+      <div class="days-container">
+        
+        <!-- Day 1: Makha Bucha -->
+        <div class="day-card card-blue">
+          <div class="day-header">
+            <span class="day-icon">🌕</span>
+            <h3>วันมาฆบูชา</h3>
+          </div>
+          <div class="day-body">
+            <p class="day-time">📅 <strong>วันเพ็ญเดือน 3</strong> (วันพระจันทร์เต็มดวงช่วงกุมภาพันธ์)</p>
+            <p class="day-desc">
+              วันสำคัญที่พระสงฆ์จำนวนมากถึง <strong>1,250 รูป</strong> เดินทางมาพบพระพุทธเจ้าพร้อมกันโดย <strong>"มิได้นัดหมาย"</strong> เพื่อรับฟังคำสอนหลักทองคำ
+            </p>
+            <div class="day-tip">
+              💡 <strong>คำศัพท์ง่ายๆ:</strong> วันนี้เป็นวันแห่ง <strong>"ความรักและความสามัคคี"</strong> ทางธรรมะ
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 2: Visakha Bucha -->
+        <div class="day-card card-gold">
+          <div class="day-header">
+            <span class="day-icon">🌸</span>
+            <h3>วันวิสาขบูชา</h3>
+          </div>
+          <div class="day-body">
+            <p class="day-time">📅 <strong>วันเพ็ญเดือน 6</strong> (วันพระจันทร์เต็มดวงช่วงพฤษภาคม)</p>
+            <p class="day-desc">
+              เป็นวันอัศจรรย์สุดยอด! เพราะมีเหตุการณ์ใหญ่ของพระพุทธเจ้าเกิดขึ้นตรงกันในวันเดียวกัน คือ 
+              <strong>ประสูติ (เกิด) ➔ ตรัสรู้ (รู้) ➔ ปรินิพพาน (ตาย)</strong>
+            </p>
+            <div class="day-tip">
+              💡 <strong>คำศัพท์ง่ายๆ:</strong> เป็นวันที่ทั่วโลกยกย่องให้เป็น <strong>วันสำคัญสากลของโลก</strong> ด้วยนะ!
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 3: Asalha Bucha -->
+        <div class="day-card card-green">
+          <div class="day-header">
+            <span class="day-icon">☸️</span>
+            <h3>วันอาสาฬหบูชา</h3>
+          </div>
+          <div class="day-body">
+            <p class="day-time">📅 <strong>วันเพ็ญเดือน 8</strong> (วันพระจันทร์เต็มดวงช่วงกรกฎาคม)</p>
+            <p class="day-desc">
+              วันที่พระพุทธเจ้า <strong>แสดงธรรมเทศนาครั้งแรก</strong> และมี <strong>พระสงฆ์รูปแรก</strong> เกิดขึ้นบนโลก ทำให้พระรัตนตรัย (พระพุทธ พระธรรม พระสงฆ์) ครบ 3 ประการสมบูรณ์แบบ
+            </p>
+            <div class="day-tip">
+              💡 <strong>คำศัพท์ง่ายๆ:</strong> วันกำเนิด <strong>"แก้วครบ 3 ดวง"</strong> เป็นครั้งแรก
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Activity Suggestion for Kids -->
+      <div class="activity-box">
+        <h4>🕯️ กิจกรรมที่พวกเราทำได้ในวันสำคัญ:</h4>
+        <div class="activity-grid">
+          <div class="act-item">⭐ ทำบุญตักบาตรตอนเช้า</div>
+          <div class="act-item">🌿 ฟังพระธรรมเทศนาที่วัด</div>
+          <div class="act-item">🕯️ เดินเวียนเทียนรอบโบสถ์ช่วงค่ำ</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TAB: เกมตอบคำถาม -->
+    <section id="quiz-tab" class="tab-content">
+      <h2 class="section-title text-center">🎮 เกมตอบคำถามคนเก่ง ป.1 🎮</h2>
+      
+      <!-- Quiz Area Wrapper -->
+      <div class="quiz-container" id="quiz-box">
+        
+        <!-- Screen 1: Start Quiz -->
+        <div class="quiz-screen active" id="quiz-start-screen">
+          <div class="quiz-welcome-img">
+            <svg viewBox="0 0 100 100" class="welcome-badge">
+              <circle cx="50" cy="50" r="45" fill="#FFF9C4" stroke="#FFD54F" stroke-width="4" />
+              <!-- Trophy -->
+              <path d="M35 30 H65 V50 C65 60 50 65 50 65 C50 65 35 60 35 50 Z" fill="#FFC107" />
+              <path d="M45 65 H55 V78 H45 Z" fill="#FFA000" />
+              <rect x="35" y="78" width="30" height="5" rx="2" fill="#E65100" />
+              <path d="M35 35 H27 V48 H35 Z" fill="none" stroke="#FFC107" stroke-width="4" stroke-linecap="round" />
+              <path d="M65 35 H73 V48 H65 Z" fill="none" stroke="#FFC107" stroke-width="4" stroke-linecap="round" />
+            </svg>
+          </div>
+          <h3>พร้อมทดสอบความเก่งหรือยังเอ่ย?</h3>
+          <p>ตอบคำถามแสนสนุก 5 ข้อ เพื่อรับเหรียญรางวัลพุทธศาสนาคนเก่งประจำห้องเรียน!</p>
+          <button class="btn btn-primary btn-large font-itim" id="btn-start-quiz">เริ่มเล่นเกมเลย! 🚀</button>
+        </div>
+
+        <!-- Screen 2: Question Active -->
+        <div class="quiz-screen" id="quiz-play-screen">
+          <div class="quiz-progress-bar-container">
+            <div class="quiz-progress-bar" id="quiz-progress"></div>
+          </div>
+          
+          <div class="quiz-header-status">
+            <span class="quiz-question-number" id="question-number-text">คำถามข้อที่ 1 / 5</span>
+            <span class="quiz-score-badge">🪙 คะแนนสะสม: <span id="current-score-text">0</span></span>
+          </div>
+
+          <!-- Question Box -->
+          <div class="quiz-question-card">
+            <h3 id="question-text">คำถามจะปรากฏที่นี่...</h3>
+          </div>
+
+          <!-- Options Grid -->
+          <div class="quiz-options-grid" id="options-container">
+            <!-- Buttons will be generated by script.js -->
+            <button class="option-btn">ตัวเลือกที่ 1</button>
+            <button class="option-btn">ตัวเลือกที่ 2</button>
+            <button class="option-btn">ตัวเลือกที่ 3</button>
+          </div>
+          
+          <!-- Answer Feedback Text -->
+          <div class="answer-feedback" id="feedback-text"></div>
+        </div>
+
+        <!-- Screen 3: Results / Badge -->
+        <div class="quiz-screen" id="quiz-result-screen">
+          <h2 class="result-title">🎉 สรุปผลคะแนน 🎉</h2>
+          
+          <!-- Badge Display -->
+          <div class="badge-display-container">
+            <div id="reward-badge-media">
+              <!-- Animated SVG Badge based on score -->
+            </div>
+            <h3 id="badge-title">เหรียญทองคำยอดเยี่ยม!</h3>
+            <p id="badge-description">สุดยอดมากเลย ตอบถูกหมดทุกข้อเลยเก่งที่สุด!</p>
+          </div>
+          
+          <div class="score-report">
+            <p>น้องๆ ทำคะแนนได้:</p>
+            <div class="large-score"><span id="final-score-text">5</span> / 5</div>
+          </div>
+
+          <button class="btn btn-primary font-itim" id="btn-restart-quiz">🎮 เล่นใหม่อีกครั้ง</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. TAB: มุมฝึกสมาธิ -->
+    <section id="meditate-tab" class="tab-content">
+      <h2 class="section-title text-center">🧘 มุมเด็กดีฝึกสมาธิ 1 นาที 🧘</h2>
+      <p class="section-desc text-center">
+        การนั่งสมาธิจะทำให้เด็กๆ มีจิตใจที่นิ่งสงบ สมองปลอดโปร่ง และทำให้เราเรียนหนังสือได้เก่งขึ้นนะ!
+      </p>
+
+      <div class="meditation-container">
+        
+        <!-- Instructions Panel -->
+        <div class="meditate-instruction" id="meditate-guide">
+          <h3>✍️ วิธีฝึกสมาธิแสนง่าย:</h3>
+          <ol class="meditate-list">
+            <li>🧘 <strong>ท่าทาง:</strong> นั่งขัดสมาธิ (ขาขวาทับขาซ้าย) ตั้งตัวตรง ยืดไหล่สบายๆ</li>
+            <li>🤲 <strong>มือ:</strong> วางมือขวาทับมือซ้ายไว้บนตัก</li>
+            <li>👁️ <strong>ดวงตา:</strong> หลับตาลงเบาๆ นุ่มนวล ไม่เกร็งตานะครับ</li>
+            <li>🎈 <strong>จังหวะ:</strong> หายใจเข้า-ออกลึกๆ นึกในใจ "พุท-โธ" หรือดูท้องพอง-ยุบ</li>
+          </ol>
+        </div>
+
+        <!-- Breathing Space (Active & Idle) -->
+        <div class="breathing-space-box">
+          <!-- Sound Control -->
+          <div class="sound-control-wrapper">
+            <button id="btn-sound-toggle" class="sound-btn" title="เปิด/ปิดเสียงสมาธิ">
+              🔊 เสียงดนตรีสมาธิ: เปิดอยู่
+            </button>
+          </div>
+
+          <!-- Animated Bubble -->
+          <div class="meditation-circle-container">
+            <div class="meditation-outer-glow"></div>
+            <div class="meditation-breathing-circle" id="breathing-circle">
+              <span id="breathing-text">พร้อมฝึกกดปุ่มด้านล่าง</span>
+            </div>
+          </div>
+
+          <!-- Timer & Controls -->
+          <div class="meditate-controls">
+            <div class="timer-display" id="meditate-timer">01:00</div>
+            <button class="btn btn-success btn-large font-itim" id="btn-meditate-start">เริ่มฝึกสมาธิ (1 นาที) ⏱️</button>
+            <button class="btn btn-danger font-itim hide" id="btn-meditate-stop">หยุดกลางคัน</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Success Screen Modal overlay style inside target -->
+      <div class="meditate-success-overlay hide" id="meditate-success-modal">
+        <div class="meditate-success-card">
+          <div class="success-icon">✨🙏✨</div>
+          <h3>เก่งมากเลยครับคนดี!</h3>
+          <p>น้องๆ ทำสมาธิครบ 1 นาทีแล้ว จิตใจจะเบิกบาน สมองแจ่มใส พร้อมเรียนรู้สิ่งดีๆ ต่อไปในวันนี้แล้วครับ</p>
+          <button class="btn btn-primary font-itim" id="btn-close-success">ขอบคุณครับ / ค่ะ 💖</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-content text-center">
+      <p>© 2026 สื่อการสอนพระพุทธศาสนา ป.1 🌸 พัฒนาด้วยความรักเพื่อเด็กไทย</p>
+      <p>จัดทำเพื่อประกอบการเรียนการสอน | พัฒนาโดยคุณครูโปรแกรมเมอร์ผู้ใจดี</p>
+      <p class="github-link"><a href="https://github.com/kmpksrn-cpu/kmpksrn-cpu.github.io.git" target="_blank">ดูโครงการบน GitHub 💻</a></p>
+    </div>
+  </footer>
+
+  <!-- Javascript Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
